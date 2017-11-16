@@ -1,3 +1,7 @@
+Welcome to the Farther wiki!
+
+# Farther Proposal
+
 [MVP List](https://github.com/pangb86/Farther/wiki/MVP-List)
 [Database Schema](https://github.com/pangb86/Farther/wiki/Database-Schema)
 [Routes](https://github.com/pangb86/Farther/wiki/Routes)
