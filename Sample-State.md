@@ -81,6 +81,7 @@
   session: {
     id: 57,
     username: "PeteFromSF",
+    email: "psmith78@gmail.com"
   }
 }
 
