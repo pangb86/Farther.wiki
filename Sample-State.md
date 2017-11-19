@@ -11,6 +11,7 @@
         speed: 15.1,
         user_id: 11,
         route_id: 1,
+        created_at: "Fri, 10 November 2017 12:16:08"
       },
       2: {
         id: 2,
@@ -19,6 +20,7 @@
         speed: 1.8,
         user_id: 23,
         route_id: 2,
+        created_at: "Wed, 1 November 2017 09:39:47"
       },
       3: {
         id: 3,
@@ -27,6 +29,7 @@
         speed: 5.8,
         user_id: 25,
         route_id: 3,
+        created_at: "Fri, 24 November 2017 14:56:12"
       }
     },
     routes: {
