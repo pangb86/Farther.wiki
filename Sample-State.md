@@ -56,14 +56,17 @@
       11: {
         id: 11,
         username: "PeteFromSF",
+        email: "psmith78@gmail.com"
       }
       23: {
         id: 23,
         username: "AlabamaMan",
+        email: "rolltide85@outlook.com"
       },
       25: {
         id: 25,
         username: "RollinNRidin",
+        email: "rollinnridin@yahoo.com"
       }
     }
   },  
