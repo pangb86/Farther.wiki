@@ -33,22 +33,25 @@
       1: {
         id: 1,
         body: "Home to Marin headlands",
+        type: "ride",
         user_id: 11,
-        distance: 36.7
+        distance: 36.7,
         elevation: 2011
       },
       2: {
         id: 2,
         body: "Loop through the woods",
+        type: "run",
         user_id: 23,
-        distance: 7.6
+        distance: 7.6,
         elevation: 430
       },
       3: {
         id: 3,
         body: "Tracks to highway",
+        type: "run"
         user_id: 25,
-        distance: 8.7
+        distance: 8.7,
         elevation: 279
       }
     },
