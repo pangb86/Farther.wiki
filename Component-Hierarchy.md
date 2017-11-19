@@ -36,6 +36,8 @@
  - `ProfileIndexContainer`
    - `WorkoutIndex`
      - `WorkoutIndexItem`
+   - `RouteIndex`
+     - `RouteIndexItem`
 
 ## Session
  - `SessionFormContainer`
