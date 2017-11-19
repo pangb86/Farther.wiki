@@ -6,49 +6,49 @@
     workouts: {
       1: {
         id: 1,
-        body: "Hawk hill on a sunny morning",
-        user_id: 11,
-        distance: 12.5,
+        title: "Hawk hill on a sunny morning",
+        description: "Riding the Tarmac with new brake pads."
         speed: 15.1,
-        elevation: 1736
+        user_id: 11,
+        route_id: 1,
       },
       2: {
         id: 2,
-        body: "Muir wood hike",
-        user_id: 25,
-        distance: 5.6,
+        title: "Muir wood hike",
+        description: "A chilly overcast day, but still worth it!",
         speed: 1.8,
-        elevation: 876
+        user_id: 23,
+        route_id: 2,
       },
       3: {
         id: 3,
-        body: "Runnin sesh",
+        title: "Runnin sesh",
+        description: "Hit some mad PR's"
+        speed: 5.8,
         user_id: 25,
-        distance: 5.6,
-        speed: 1.8,
-        elevation: 876
+        route_id: 3,
       }
     },
     routes: {
       1: {
         id: 1,
-        body: "Santa Barbara hills",
+        body: "Home to Marin headlands",
         user_id: 11,
         distance: 36.7
         elevation: 2011
       },
       2: {
         id: 2,
-        body: "NYC west side",
-        user_id: 25,
+        body: "Loop through the woods",
+        user_id: 23,
         distance: 7.6
-        elevation: 176
+        elevation: 430
       },
       3: {
         id: 3,
         body: "Tracks to highway",
         user_id: 25,
-        distance: 24.7
+        distance: 8.7
         elevation: 279
       }
     },
