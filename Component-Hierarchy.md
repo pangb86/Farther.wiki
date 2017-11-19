@@ -31,6 +31,9 @@
     - `RoutesIndex`
       - `RoutesIndexItem` 
 
+ - `RouteShowContainer`
+   - `RouteShow`
+
   - `RouteFormContainer`
     - `RouteForm`
 
