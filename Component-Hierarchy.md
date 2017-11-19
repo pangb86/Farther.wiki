@@ -15,11 +15,6 @@
    - `WorkoutsIndex`
      - `WorkoutsIndexItem`
 
- - `ProfileIndexContainer`
-   - `WorkoutIndex`
-     - `WorkoutIndexItem`
-
-
  - `WorkoutShowContainer`
    - `WorkoutShow`
 
@@ -36,6 +31,11 @@
 
   - `RouteFormContainer`
     - `RouteForm`
+
+## Profile
+ - `ProfileIndexContainer`
+   - `WorkoutIndex`
+     - `WorkoutIndexItem`
 
 ## Session
  - `SessionFormContainer`
