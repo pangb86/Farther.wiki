@@ -9,16 +9,11 @@
 ## Nav Bar
  - `SessionButtonsContainer`
    - `SessionButtons`
-## Routes
+
+## Workouts
  - `WorkoutsIndexContainer`
    - `WorkoutsIndex`
      - `WorkoutsIndexItem`
-
-
- - `RoutesIndexContainer`
-   - `RoutesIndex`
-     - `RoutesIndexItem` 
-
 
  - `ProfileIndexContainer`
    - `WorkoutIndex`
@@ -28,13 +23,16 @@
  - `WorkoutShowContainer`
    - `WorkoutShow`
 
-
- - `RouteFormContainer`
-   - `RouteForm`
-
-
  - `WorkoutFormContainer`
    - `WorkoutForm`
+
+## Routes
+  - `RoutesIndexContainer`
+   - `RoutesIndex`
+     - `RoutesIndexItem` 
+
+  - `RouteFormContainer`
+   - `RouteForm`
 
 ## Session
  - `SessionFormContainer`
