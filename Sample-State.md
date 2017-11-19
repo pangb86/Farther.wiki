@@ -32,7 +32,7 @@
     routes: {
       1: {
         id: 1,
-        body: "Home to Marin headlands",
+        title: "Home to Marin headlands",
         type: "ride",
         user_id: 11,
         distance: 36.7,
@@ -40,7 +40,7 @@
       },
       2: {
         id: 2,
-        body: "Loop through the woods",
+        title: "Loop through the woods",
         type: "run",
         user_id: 23,
         distance: 7.6,
@@ -48,7 +48,7 @@
       },
       3: {
         id: 3,
-        body: "Tracks to highway",
+        title: "Tracks to highway",
         type: "run"
         user_id: 25,
         distance: 8.7,
