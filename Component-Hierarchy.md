@@ -3,8 +3,8 @@
 - Root
   - App
     -Nav Bar
-    -Main Page
-    -Footer
+      -Main Page
+      -Footer
 ## Nav Bar
  - SessionButtonsContainer
    - SessionButtons
