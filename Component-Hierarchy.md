@@ -1,14 +1,18 @@
 # Component Hierarchy
 ## Functional Component Hierarchy
- - Root
-   - App
-     - Nav Bar
-     - Main Page
-     - Footer
+ - `Root`
+   - `App`
+     - `NavBar`
+     - `MainPage`
+     - `Footer`
 
 ## Nav Bar
- - SessionButtonsContainer
-   - SessionButtons
+ - `SessionButtonsContainer`
+   - `SessionButtons`
 ## Routes
+ - `RoutesIndexContainer`
+   - `RoutesIndex`
+     - `RoutesIndexItem`
+
 
 ## Session
