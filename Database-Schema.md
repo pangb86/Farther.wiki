@@ -19,6 +19,7 @@ column name       | data type | details
 `id`              | integer   | not null, primary key
 `title`           | string    | not null
 `description`     | text      | not null
+`speed`           | float     | not null
 `user_id`         | integer   | not null, indexed
 `route_id`        | integer   | not null, indexed
 `created_at`      | datetime  | not null
