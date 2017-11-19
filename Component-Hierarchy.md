@@ -10,9 +10,25 @@
  - `SessionButtonsContainer`
    - `SessionButtons`
 ## Routes
+ - `WorkoutsIndexContainer`
+   - `WorkoutsIndex`
+     - `WorkoutsIndexItem`
+
  - `RoutesIndexContainer`
    - `RoutesIndex`
-     - `RoutesIndexItem`
+     - `RoutesIndexItem` 
 
+ - `ProfileIndexContainer`
+   - `WorkoutIndex`
+     - `WorkoutIndexItem`
+
+ - `WorkoutShowContainer`
+   - `WorkoutShow`
+
+ - `RouteFormContainer`
+   - `RouteForm`
+
+ - `WorkoutFormContainer`
+   - `WorkoutForm`
 
 ## Session
