@@ -19,3 +19,12 @@
  - `DELETE /api/routes/:id` - remove a route
 
 # Frontend Routes
+ - `/login' - log in
+ - `/signup` - sign up
+ - `/workouts` - workout index, homepage
+ - `/routes` - routes index
+ - `/users/:userId` - user profile 
+ - `/workouts/new` - create a workout
+ - `/routes/new` - create a route
+ - `/workouts/:workoutId` - show a workout
+ - `/routes/:routeId` - show a route
