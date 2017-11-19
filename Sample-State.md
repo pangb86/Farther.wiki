@@ -70,7 +70,8 @@
   },
   errors: {
     login: ["Invalid username or password"],
-    chirpForm: ["Route title cannot be blank"],
+    workoutForm: ["Workout title cannot be blank"],
+    routeForm: ["Route title cannot be blank"],
   },
   session: {
     id: 57,
