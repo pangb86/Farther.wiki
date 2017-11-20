@@ -10,8 +10,8 @@
 ## `workouts`
  - `GET /api/workouts` - return relevant workouts
  - `GET /api/workouts/:id` - returns workout
- - `POST /api/chirps` - creates a workout
- - `DELETE /api/chirps/:id` - remove a workout
+ - `POST /api/workouts` - creates a workout
+ - `DELETE /api/workouts/:id` - remove a workout
 ## `routes` 
  - `GET /api/routes` - return relevant routes
  - `GET /api/routes/:id` - returns routes
