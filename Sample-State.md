@@ -7,7 +7,8 @@
       1: {
         id: 1,
         title: "Hawk hill on a sunny morning",
-        description: "Riding the Tarmac with new brake pads."
+        description: "Riding the Tarmac with new brake pads.",
+        duration: "2:25:49",
         speed: 15.1,
         user_id: 11,
         route_id: 1,
@@ -17,6 +18,7 @@
         id: 2,
         title: "Muir wood hike",
         description: "A chilly overcast day, but still worth it!",
+        duration: "4:13:20",
         speed: 1.8,
         user_id: 23,
         route_id: 2,
@@ -25,7 +27,8 @@
       3: {
         id: 3,
         title: "Runnin sesh",
-        description: "Hit some mad PR's"
+        description: "Hit some mad PR's",
+        duration: "1:30:00",
         speed: 5.8,
         user_id: 25,
         route_id: 3,
