@@ -18,7 +18,7 @@
 
 ## Workout Form 
 
-![workout form](https://raw.githubusercontent.com/pangb86/Farther/master/wireframes/workout_show.png)
+![workout form](https://raw.githubusercontent.com/pangb86/Farther/master/wireframes/workout_form.png)
 
 ## Routes Index
 
