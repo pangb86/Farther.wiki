@@ -10,6 +10,7 @@
  - `NavBar`
    - `SessionButtonsContainer`
      - `SessionButtons`
+       - State: `session`
 
 ## Workouts
  - `MainPage`
