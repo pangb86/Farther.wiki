@@ -39,6 +39,8 @@
       1: {
         id: 1,
         title: "Home to Marin headlands",
+        start_point: "37.708729, -122.452868",
+        end_point: "37.831325, -122.523382",
         type: "ride",
         user_id: 11,
         distance: 36.7,
@@ -47,6 +49,8 @@
       2: {
         id: 2,
         title: "Loop through the woods",
+        start_point: "37.891267, -122.569239",
+        end_point: "37.901708, -122.602422",
         type: "run",
         user_id: 23,
         distance: 7.6,
@@ -55,6 +59,8 @@
       3: {
         id: 3,
         title: "Tracks to highway",
+        start_point: "34.038200, -118.377271",
+        end_point: "34.018223, -118.492871",
         type: "run"
         user_id: 25,
         distance: 8.7,
