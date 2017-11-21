@@ -32,6 +32,8 @@ column name       | data type | details
 ----------------- | --------- | -------
 `id`              | integer   | not null, primary key
 `title`           | string    | not null
+`start_point`     | float     | not null
+`end_point`       | float     | not null
 `type`            | string    | not null
 `distance`        | float     | not null
 `elevation`       | integer   | not null
