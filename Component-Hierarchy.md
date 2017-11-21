@@ -60,3 +60,4 @@
 - `MainPage`
   - `SessionFormContainer`
     - `SessionForm`
+      - State: `errors.login`
