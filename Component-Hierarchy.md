@@ -14,34 +14,40 @@
 
 ## Workouts
  - `MainPage`
+   - Route: `/workouts`
    - `WorkoutsIndexContainer`
      - `WorkoutsIndex`
        - `WorkoutsIndexItem`
          - State: `workouts[:id]`, `ui`
 
  - `MainPage`
+   - Route: `/workouts/:workoutId`
    - `WorkoutShowContainer`
      - `WorkoutShow`
        - State: `workouts[:id]`, `ui`
 
  - `MainPage`
+   - Route: `/workouts/new`
    - `WorkoutFormContainer`
      - `WorkoutForm`
        - State: `errors.workoutForm`
 
 ## Routes
  - `MainPage`
+   - Route: `/routes`
    - `RoutesIndexContainer`
      - `RoutesIndex`
        - `RoutesIndexItem` 
          - State: `routes[:id]`, `ui`
  
 - `MainPage`
+   - Route: `/routes/:routeId`
    - `RouteShowContainer`
      - `RouteShow`
        - State: `workouts[:id]`, `ui`
 
  - `MainPage`
+   - Route: `/routes/new`
    - `RouteFormContainer`
      - `RouteForm`
        - State: `errors.routeForm`
