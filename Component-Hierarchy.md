@@ -51,8 +51,10 @@
    - `ProfileIndexContainer`
      - `WorkoutIndex`
        - `WorkoutIndexItem`
+         - State: `workouts[:id]`, `ui`
      - `RouteIndex`
        - `RouteIndexItem`
+         - State: `routes[:id]`, `ui`
 
 ## Session
 - `MainPage`
