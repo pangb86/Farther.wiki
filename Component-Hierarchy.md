@@ -65,6 +65,7 @@
 
 ## Session
 - `MainPage`
+  - Route: `/login`
   - `SessionFormContainer`
     - `SessionForm`
       - State: `errors.login`
