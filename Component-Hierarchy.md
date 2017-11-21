@@ -17,13 +17,17 @@
    - `WorkoutsIndexContainer`
      - `WorkoutsIndex`
        - `WorkoutsIndexItem`
+         - State: `workouts[:id]`, `ui`
 
  - `MainPage`
    - `WorkoutShowContainer`
      - `WorkoutShow`
+       - State: `workouts[:id]`, `ui`
+
  - `MainPage`
    - `WorkoutFormContainer`
      - `WorkoutForm`
+       - State: `errors.workoutForm`
 
 ## Routes
  - `MainPage`
