@@ -11,15 +11,17 @@
    - `SessionButtons`
 
 ## Workouts
- - `WorkoutsIndexContainer`
-   - `WorkoutsIndex`
-     - `WorkoutsIndexItem`
+ - `MainPage`
+   - `WorkoutsIndexContainer`
+     - `WorkoutsIndex`
+       - `WorkoutsIndexItem`
 
- - `WorkoutShowContainer`
-   - `WorkoutShow`
-
- - `WorkoutFormContainer`
-   - `WorkoutForm`
+ - `MainPage`
+   - `WorkoutShowContainer`
+     - `WorkoutShow`
+ - `MainPage`
+   - `WorkoutFormContainer`
+     - `WorkoutForm`
 
 ## Routes
   - `RoutesIndexContainer`
