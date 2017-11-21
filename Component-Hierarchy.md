@@ -24,22 +24,26 @@
      - `WorkoutForm`
 
 ## Routes
-  - `RoutesIndexContainer`
-    - `RoutesIndex`
-      - `RoutesIndexItem` 
+ - `MainPage`
+   - `RoutesIndexContainer`
+     - `RoutesIndex`
+       - `RoutesIndexItem` 
+ 
+- `MainPage`
+   - `RouteShowContainer`
+     - `RouteShow`
 
- - `RouteShowContainer`
-   - `RouteShow`
-
-  - `RouteFormContainer`
-    - `RouteForm`
+ - `MainPage`
+   - `RouteFormContainer`
+     - `RouteForm`
 
 ## Profile
- - `ProfileIndexContainer`
-   - `WorkoutIndex`
-     - `WorkoutIndexItem`
-   - `RouteIndex`
-     - `RouteIndexItem`
+ - `MainPage`
+   - `ProfileIndexContainer`
+     - `WorkoutIndex`
+       - `WorkoutIndexItem`
+     - `RouteIndex`
+       - `RouteIndexItem`
 
 ## Session
  - `SessionFormContainer`
