@@ -54,6 +54,7 @@
 
 ## Profile
  - `MainPage`
+   - Route: `/user/:userId`
    - `ProfileIndexContainer`
      - `WorkoutIndex`
        - `WorkoutIndexItem`
