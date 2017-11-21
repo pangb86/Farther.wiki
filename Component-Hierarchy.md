@@ -7,8 +7,9 @@
      - `Footer`
 
 ## Nav Bar
- - `SessionButtonsContainer`
-   - `SessionButtons`
+ - `NavBar`
+   - `SessionButtonsContainer`
+     - `SessionButtons`
 
 ## Workouts
  - `MainPage`
