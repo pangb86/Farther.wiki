@@ -34,14 +34,17 @@
    - `RoutesIndexContainer`
      - `RoutesIndex`
        - `RoutesIndexItem` 
+         - State: `routes[:id]`, `ui`
  
 - `MainPage`
    - `RouteShowContainer`
      - `RouteShow`
+       - State: `workouts[:id]`, `ui`
 
  - `MainPage`
    - `RouteFormContainer`
      - `RouteForm`
+       - State: `errors.routeForm`
 
 ## Profile
  - `MainPage`
