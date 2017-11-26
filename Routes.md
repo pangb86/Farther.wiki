@@ -19,6 +19,7 @@
  - `DELETE /api/routes/:id` - remove a route
 
 # Frontend Routes
+ - `/splash` - splash page
  - `/login` - log in
  - `/signup` - sign up
  - `/workouts` - workout index, homepage
